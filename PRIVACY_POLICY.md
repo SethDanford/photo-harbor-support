@@ -34,5 +34,3 @@ I do not sell or rent personal information. This policy page is hosted by GitHub
 ## Contact
 
 For questions about this policy or help removing local app data, contact Seth Danford at [anoraxstudio@gmail.com](mailto:anoraxstudio@gmail.com).
-
-I will update the effective date when I post a revised policy.
